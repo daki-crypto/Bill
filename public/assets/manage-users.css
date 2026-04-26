@@ -1,0 +1,369 @@
+body.manage-users-body {
+	margin: 0;
+	min-height: 100vh;
+	background:
+		radial-gradient(circle at top left, rgba(27, 163, 111, 0.16), transparent 28%),
+		radial-gradient(circle at bottom right, rgba(17, 90, 76, 0.12), transparent 30%),
+		#f3f6f4;
+	color: #162127;
+	font-family: "Manrope", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.manage-shell {
+	padding: 24px;
+}
+
+.manage-frame {
+	max-width: 1380px;
+	margin: 0 auto;
+	display: grid;
+	grid-template-columns: 260px minmax(0, 1fr);
+	gap: 24px;
+	align-items: start;
+}
+
+.manage-sidebar,
+.manage-card,
+.manage-hero-card {
+	border-radius: 28px;
+	background: rgba(255, 255, 255, 0.92);
+	box-shadow: 0 24px 60px rgba(16, 34, 28, 0.12);
+	border: 1px solid rgba(13, 92, 70, 0.08);
+	backdrop-filter: blur(6px);
+}
+
+.manage-sidebar {
+	padding: 24px;
+	background: linear-gradient(160deg, #18383f 0%, #0f7b59 55%, #0d5c46 100%);
+	color: #eff7f4;
+	position: sticky;
+	top: 24px;
+}
+
+.manage-brand-wrap {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	margin-bottom: 28px;
+}
+
+.manage-logo {
+	width: 62px;
+	height: 62px;
+	object-fit: contain;
+	padding: 10px;
+	border-radius: 18px;
+	background: rgba(255, 255, 255, 0.12);
+	border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.manage-eyebrow {
+	font-size: 0.78rem;
+	font-weight: 800;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: #12885b;
+}
+
+.manage-sidebar .manage-eyebrow {
+	color: rgba(210, 247, 232, 0.8);
+}
+
+.manage-brand-title {
+	font-size: 1.45rem;
+	font-weight: 800;
+	color: #fff;
+}
+
+.manage-nav {
+	display: grid;
+	gap: 12px;
+}
+
+.manage-nav-link {
+	display: block;
+	padding: 14px 16px;
+	border-radius: 16px;
+	color: #eff7f4;
+	text-decoration: none;
+	font-weight: 700;
+	border: 1px solid rgba(255, 255, 255, 0.14);
+	background: rgba(255, 255, 255, 0.05);
+	transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.manage-nav-link:hover,
+.manage-nav-link.is-active {
+	transform: translateY(-1px);
+	background: rgba(255, 255, 255, 0.16);
+	border-color: rgba(255, 255, 255, 0.22);
+	color: #fff;
+}
+
+.manage-main {
+	display: grid;
+	gap: 24px;
+}
+
+.manage-hero-card {
+	padding: 24px 28px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 16px;
+}
+
+.manage-title {
+	margin: 4px 0 0;
+	font-size: 2rem;
+	font-weight: 800;
+	color: #162127;
+}
+
+.manage-total-pill {
+	padding: 12px 18px;
+	border-radius: 999px;
+	font-weight: 800;
+	color: #0d5c46;
+	background: rgba(18, 136, 91, 0.1);
+	border: 1px solid rgba(18, 136, 91, 0.16);
+	white-space: nowrap;
+}
+
+.manage-alert {
+	margin: 0;
+	border-radius: 18px;
+	border: 0;
+	box-shadow: 0 10px 24px rgba(16, 34, 28, 0.08);
+}
+
+.manage-grid {
+	display: grid;
+	grid-template-columns: 400px minmax(0, 1fr);
+	gap: 24px;
+	align-items: start;
+}
+
+.manage-form-stack,
+.manage-content-stack {
+	display: grid;
+	gap: 24px;
+}
+
+.manage-card {
+	overflow: hidden;
+}
+
+.manage-card-header {
+	padding: 18px 22px;
+	font-size: 1.02rem;
+	font-weight: 800;
+	color: #16324f;
+	border-bottom: 1px solid rgba(13, 92, 70, 0.08);
+	background: rgba(246, 250, 248, 0.95);
+}
+
+.manage-card-header-split {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px;
+}
+
+.manage-card-body {
+	padding: 22px;
+}
+
+.manage-form-grid {
+	display: grid;
+	gap: 18px;
+}
+
+.form-label {
+	font-weight: 700;
+	color: #23384f;
+	margin-bottom: 0.5rem;
+}
+
+.form-control,
+.form-select {
+	border: 1px solid #d7e0ea;
+	border-radius: 14px;
+	padding: 0.9rem 1rem;
+	font-size: 1rem;
+	box-shadow: none;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+	background-color: #fff;
+}
+
+.form-control:focus,
+.form-select:focus {
+	border-color: #4da3ff;
+	box-shadow: 0 0 0 0.2rem rgba(77, 163, 255, 0.16);
+}
+
+.manage-action-row {
+	display: flex;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.manage-primary-btn,
+.manage-secondary-btn,
+.manage-ghost-btn,
+.manage-table-btn {
+	border-radius: 14px;
+	font-weight: 700;
+	padding: 0.85rem 1rem;
+	border: 0;
+	transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.manage-primary-btn {
+	background: linear-gradient(135deg, #24c088 0%, #116e57 100%);
+	box-shadow: 0 14px 30px rgba(17, 110, 87, 0.22);
+	color: #fff;
+}
+
+.manage-primary-btn:hover,
+.manage-secondary-btn:hover,
+.manage-ghost-btn:hover,
+.manage-table-btn:hover {
+	transform: translateY(-1px);
+}
+
+.manage-secondary-btn {
+	background: linear-gradient(135deg, #1b8a6b 0%, #0d5c46 100%);
+	color: #fff;
+}
+
+.manage-ghost-btn {
+	background: rgba(18, 136, 91, 0.08);
+	color: #0d5c46;
+	border: 1px solid rgba(18, 136, 91, 0.14);
+	padding: 0.85rem 1rem;
+}
+
+.manage-compact-btn {
+	padding: 0.55rem 0.9rem;
+	font-size: 0.92rem;
+}
+
+.manage-table {
+	margin: 0;
+	--bs-table-bg: transparent;
+	--bs-table-striped-bg: rgba(17, 110, 87, 0.04);
+	--bs-table-hover-bg: rgba(18, 136, 91, 0.06);
+	min-width: 640px;
+}
+
+.manage-table thead th {
+	border-bottom-width: 1px;
+	border-color: rgba(13, 92, 70, 0.08);
+	color: #4e6272;
+	font-size: 0.88rem;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	font-weight: 800;
+	padding: 16px 14px;
+	background: rgba(246, 250, 248, 0.95);
+}
+
+.manage-table tbody td {
+	padding: 16px 14px;
+	border-color: rgba(13, 92, 70, 0.08);
+	vertical-align: middle;
+}
+
+.manage-table-actions {
+	display: inline-flex;
+	gap: 10px;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+
+.manage-table-btn {
+	padding: 0.5rem 0.9rem;
+	font-size: 0.9rem;
+	box-shadow: none;
+}
+
+.manage-table-btn-edit {
+	background: rgba(18, 136, 91, 0.12);
+	color: #0d5c46;
+	border: 1px solid rgba(18, 136, 91, 0.14);
+}
+
+.manage-table-btn-delete {
+	background: rgba(215, 59, 80, 0.1);
+	color: #b42336;
+	border: 1px solid rgba(215, 59, 80, 0.14);
+}
+
+.manage-role-pill {
+	display: inline-flex;
+	align-items: center;
+	padding: 8px 12px;
+	border-radius: 999px;
+	background: rgba(18, 136, 91, 0.1);
+	color: #0d5c46;
+	font-weight: 800;
+	text-transform: capitalize;
+}
+
+.manage-video-card .manage-card-body {
+	padding: 0;
+}
+
+.manage-video {
+	display: block;
+	width: 100%;
+	height: 100%;
+	min-height: 360px;
+	object-fit: cover;
+	border-radius: 0 0 28px 28px;
+	background: linear-gradient(135deg, #0d5c46 0%, #18383f 100%);
+	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 1199.98px) {
+	.manage-frame,
+	.manage-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.manage-sidebar {
+		position: static;
+	}
+}
+
+@media (max-width: 767.98px) {
+	.manage-shell {
+		padding: 14px;
+	}
+
+	.manage-hero-card {
+		padding: 20px;
+		align-items: flex-start;
+		flex-direction: column;
+	}
+
+	.manage-title {
+		font-size: 1.6rem;
+	}
+
+	.manage-card-body,
+	.manage-card-header,
+	.manage-sidebar {
+		padding-left: 18px;
+		padding-right: 18px;
+	}
+
+	.manage-video {
+		min-height: 240px;
+	}
+
+	.table-responsive {
+		border-radius: 0 0 28px 28px;
+	}
+}
